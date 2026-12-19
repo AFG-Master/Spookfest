@@ -10,7 +10,7 @@ Driving Empire Winterfest (Christmas) auto farm by **LegitScripts**.
 - Stocking and present markers
 - Anti-AFK, auto start, server hop
 - Works on mobile
-- **Parts shop auto-buy**: pick 0-10 of each event car part, tap Buy, it buys them all with Presents (never Robux)
+- **Parts shop auto-buy**: pick 0-10 of each event car part, tap Buy, it buys them all instantly with Presents (never Robux)
 
 ```lua
 loadstring(game:HttpGet("https://raw.githubusercontent.com/AFG-Master/Spookfest/main/spookfest.lua"))()
