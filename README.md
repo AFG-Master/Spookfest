@@ -1,15 +1,18 @@
-# 🎃 SPOOKFEST
+# WINTERFEST
 
-Driving Empire Halloween auto farm by **LegitScripts**.
+Driving Empire Winterfest (Christmas) auto farm by **LegitScripts**.
 
-- Pumpkins (100) first, then candy, across the whole map
-- Magnet / Teleport / Fly methods
-- Pumpkin, candy and piece markers
+- Stockings (300) first, then presents (30), across the whole map
+- Magnet / Teleport / Fly methods, plus Sleigh: your car flies through the presents
+- Live Presents balance and a goal bar for the event cars
+- Stocking and present markers
 - Anti-AFK, auto start, server hop
 - Works on mobile
 
 ```lua
 loadstring(game:HttpGet("https://raw.githubusercontent.com/AFG-Master/Spookfest/main/spookfest.lua"))()
 ```
+
+Same link as the Halloween script: it now loads the Winterfest version.
 
 Protected build. Please don't reupload or resell it.
