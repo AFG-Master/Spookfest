@@ -4,6 +4,8 @@ Driving Empire Winterfest (Christmas) auto farm by **LegitScripts**.
 
 - Stockings (300) first, then presents (30), across the whole map
 - Magnet / Teleport / Fly methods, plus Sleigh: your car flies through the presents
+- Auto Santa Chase: follows Santa's sleigh (every 15 min) for batches of presents
+- Next-sleigh timer, event countdown and teleports to the event places
 - Live Presents balance and a goal bar for the event cars
 - Stocking and present markers
 - Anti-AFK, auto start, server hop
